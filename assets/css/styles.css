@@ -1,0 +1,79 @@
+body{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.btn{
+    font-size: 17px;
+}
+.alert-box {
+    margin-top: 30px;
+    width: 30%;
+    background-color: #51131a;
+    border: solid #EA868F 2px;
+    border-radius: 10px;
+    color: #EA868F;
+}
+.header {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: #031633;
+    color:#3A9AFE;
+}
+.header h1 {
+    font-size: 60px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.add_student{
+    background-color: #051B11;
+    padding: 7px;
+    width: fit-content;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #67B798;
+    border: solid 2px #67B798;
+    align-self: flex-end;
+    font-size: 20px;
+}
+.btn-primary {
+    background-color: #031633;
+    border: #031633 solid;
+    color: #3A9AFE;
+}
+
+.btn-danger {
+    background-color: #51131a;
+    color: #EA868F;
+}
+
+.btn-secondary {
+    background-color: #343A40;
+    color: #F8F9EE;
+}
+
+.form-label{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.form-control{
+    border: solid #3A9AFE 2px;
+
+}
+
+.alert-danger{
+    color: #51131a;
+    background-color: #EA868F;
+    font-size: 20px;
+    margin: 20px;
+}
+table{
+    font-size: 20px;
+}
+svg {
+    height: 20px;
+    width: 20px;
+    margin: 20px;
+}
